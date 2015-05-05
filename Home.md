@@ -16,17 +16,20 @@ The bulk of the system is intended to work with Markdown that includes a YAML he
 
 ## Manipulation Tools
 
-* markdown-extract  
+* `markdown-extract`  
   Extracts sections out of a Markdown file based on classes or identifiers.
-* markdown-filter-links  
+* `markdown-filter-links`  
   Filters out links that have a specific class, also removes attributes from links.
-* markdown-include: Expands a Markdown file that includes other ones into a single document.
-* markdown-join: Combined one or more Markdown + YAML files into a single formatted one.
-* markdown-split: Splits a Markdown file into its components, mainly used to reverse `markdown-join`.
+* `markdown-include`  
+  Expands a Markdown file that includes other ones into a single document.
+* `markdown-join`  
+  Combined one or more Markdown + YAML files into a single formatted one.
+* `markdown-split`  
+  Splits a Markdown file into its components, mainly used to reverse `markdown-join`.
 
 ## Formatting Tools
 
-* [format-markdown-epub](Format EPUB)
+* [[format-markdown-epub|Format-EPUB]]
 * format-markdown-odt
 * format-markdown-pdf
 
