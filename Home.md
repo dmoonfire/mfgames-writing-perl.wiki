@@ -8,11 +8,16 @@ The bulk of the system is intended to work with Markdown that includes a YAML he
 
 ## Query Tools
 
-* list-unique-words: Used to create a list of words and names that don't appear in the standard dictionaries.
-* markdown-wc: Counts the number of words in one or more Markdown files, excluding the YAML header.
-* markdown-word-breakdown: Counts the occurrences of each word in a Markdown file.
-* sentence-prefix: Gives the beginning of every sentence. (Not YAML aware yet.)
-* summarize-git-differences: A tool for listing the differences between two Git versions and identifying inserts and deletions throughout the document.
+* `list-unique-words`  
+  Used to create a list of words and names that don't appear in the standard dictionaries.
+* `markdown-wc`  
+  Counts the number of words in one or more Markdown files, excluding the YAML header.
+* `markdown-word-breakdown`  
+  Counts the occurrences of each word in a Markdown file.
+* `sentence-prefix`  
+  Gives the beginning of every sentence. (Not YAML aware yet.)
+* `summarize-git-differences`  
+  A tool for listing the differences between two Git versions and identifying inserts and deletions throughout the document.
 
 ## Manipulation Tools
 
@@ -31,16 +36,20 @@ The bulk of the system is intended to work with Markdown that includes a YAML he
 
 * [`format-markdown-epub`](Format-EPUB)  
    Formats a Markdown file into an EPUB file.
-* format-markdown-odt
-* format-markdown-pdf
+* `format-markdown-odt`  
+   Formats a Markdown file into an OpenOffice/Libreoffice document.
+* `format-markdown-pdf`  
+   Formats a Markdown file into a PDF.
 
 ## Conversion
 
-* creole2markdown: A script for converting a Creole file into Markdown with YAML.
+* `creole2markdown`  
+  A script for converting a Creole file into Markdown with YAML.
 
 ## Spell Checking
 
 The `caspell` is a wrapper around `aspell` that is can be used to create project or world-specific dictionary entries without using LocalWords or other methods.
 
-* caspell
-* localwords2cspell: Converts the `LocalWords` attribute in a YAML header into a single `local.words` file for `caspell`.
+* `caspell`
+* `localwords2cspell`  
+  Converts the `LocalWords` attribute in a YAML header into a single `local.words` file for `caspell`.
