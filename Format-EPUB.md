@@ -15,8 +15,8 @@ The following options are available:
 | --dedication | Moves the "Dedication" before the table of contents, removes the title, centers the section, and removes it from the TOC. |
 | --epigraphs | Splits blockquotes with a "---" into two lines and assigns a different attribute to the second one. |
 | --epub3, -3 | Generates an EPUB3 output file. |
-| --filter-links=*selector* | Filters out links inside the source file using the given selector. See `[[markdown-filter-links|Filter Links]]` for more information. Can be used more than once. |
-| --include, -i | Expands the source file using `[[markdown-include|Include]]`. |
+| --filter-links=*selector* | Filters out links inside the source file using the given selector. See [`markdown-filter-links`](Filter Links) for more information. Can be used more than once. |
+| --include, -i | Expands the source file using [`markdown-include`](Expanding Markdown). |
 | --metadata=`epub.xml`, -m `epub.xml` | Uses the given `epub.xml` to provide additional metadata to `pandoc`. |
 | --output=`output.epub`, -o `output.epub` | Determines the output file for the input. If not present, the name is inferred from the input file. Cannot be used with multiple input files. |
 | --verbose, -v | Gives informational messages while running. |
