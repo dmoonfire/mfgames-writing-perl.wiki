@@ -29,7 +29,7 @@ The bulk of the system is intended to work with Markdown that includes a YAML he
 
 ## Formatting Tools
 
-* `[format-markdown-epub](Format-EPUB)`  
+* [`format-markdown-epub`](Format-EPUB)  
    Formats a Markdown file into an EPUB file.
 * format-markdown-odt
 * format-markdown-pdf
